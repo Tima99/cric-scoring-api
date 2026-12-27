@@ -1,6 +1,7 @@
 node_modules
 app-config.json
 branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
+!.env.example
+!.env.sample
+!.env.template
 config.bat
